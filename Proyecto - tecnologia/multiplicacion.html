@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendamos a Multiplicar</title>
+  <style>
+    body { font-family: "Comic Sans MS", cursive; background: linear-gradient(#a2d2ff, #bde0fe); margin: 0; text-align: center; }
+    .barra { background-color: #0096c7; padding: 15px; }
+    .barra a { text-decoration: none; color: white; margin: 0 10px; padding: 10px 15px; border-radius: 8px; transition: 0.3s; }
+    .barra a:hover { background-color: #00b4d8; }
+    h1 { color: #0077b6; font-size: 2.5em; margin-top: 40px; }
+    p { font-size: 1.3em; width: 80%; margin: auto; }
+    img { width: 150px; margin: 20px; animation: flotar 3s ease-in-out infinite; }
+    input { font-size: 1.1em; padding: 8px; border-radius: 8px; border: 2px solid #0077b6; }
+    button { background-color: #0077b6; color: white; border: none; padding: 10px 20px; border-radius: 10px; font-weight: bold; transition: 0.3s; }
+    button:hover { background-color: #023e8a; transform: scale(1.1); }
+    @keyframes flotar { 0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);} }
+  </style>
+</head>
+<body>
+  <div class="barra">
+    <a href="Pagina web-proyecto.html">Inicio</a>
+    <a href="suma.html">Suma ➕</a>
+    <a href="resta.html">Resta ➖</a>
+    <a href="multiplicacion.html">Multiplicación ✖️</a>
+    <a href="division.html">División ➗</a>
+  </div>
+
+  <center>
+    <h1>¡Aprendamos a Multiplicar! ✖️</h1>
+    <p>Multiplicar es sumar varias veces el mismo número.  
+    Ejemplo: <b>3 × 2</b> es lo mismo que <b>2 + 2 + 2 = 6</b>.</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/4230/4230626.png" alt="Multiplicación divertida">
+
+    <h2>🧮 ¡Hora de practicar!</h2>
+    <p>Resuelve: 4 × 3 = <input type="number" id="res1"> </p>
+    <p>Resuelve: 6 × 5 = <input type="number" id="res2"> </p>
+    <button onclick="comprobar()">Comprobar</button>
+  </center>
+
+  <script>
+    function comprobar() {
+      let r1 = document.getElementById("res1").value;
+      let r2 = document.getElementById("res2").value;
+
+      if (r1 == 12 && r2 == 30) {
+        alert('¡Muy bien, pequeño genio! 🤓');
+      } else {
+        alert('❌ ¡Ups! Alguna respuesta está mal, inténtalo otra vez.');
+      }
+    }
+  </script>
+</body>
+</html>

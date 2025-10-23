@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operaciones Básicas para Niños</title>
+  <style>
+    body {
+      font-family: "Comic Sans MS", cursive;
+      margin: 0;
+      background: linear-gradient(to bottom right, #a2d2ff, #caf0f8, #fff);
+      color: #023047;
+    }
+
+    /* Barra superior */
+    .barra {
+      background-color: #0096c7;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .barra a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      margin: 0 10px;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .barra a:hover {
+      background-color: #00b4d8;
+    }
+
+    /* Título e introducción */
+    h1 {
+      color: #0077b6;
+      font-size: 2.5em;
+      margin-top: 40px;
+      animation: aparecer 1s ease;
+    }
+
+    p {
+      font-size: 1.3em;
+      width: 80%;
+      margin: auto;
+      line-height: 1.5em;
+    }
+
+    .resaltado {
+      color: #ff6b6b;
+      font-weight: bold;
+    }
+
+    /* Imagen */
+    img {
+      width: 180px;
+      margin: 30px;
+      animation: flotar 3s ease-in-out infinite;
+    }
+
+    /* Botones */
+    .botones a {
+      text-decoration: none;
+      color: white;
+      font-size: 1.1em;
+      font-weight: bold;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin: 10px;
+      display: inline-block;
+      transition: 0.3s;
+      box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    }
+
+    .suma { background-color: #ffb703; }
+    .resta { background-color: #fb8500; }
+    .multi { background-color: #8ecae6; }
+    .divi { background-color: #219ebc; }
+
+    .botones a:hover {
+      transform: scale(1.1);
+      filter: brightness(1.1);
+    }
+
+    /* Animaciones */
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Barra superior -->
+  <div class="barra">
+    <a href="Pagina web-proyecto.html">Inicio</a>
+    <a href="suma.html">Suma ➕</a>
+    <a href="resta.html">Resta ➖</a>
+    <a href="multiplicacion.html">Multiplicación ✖️</a>
+    <a href="division.html">División ➗</a>
+  </div>
+
+  <!-- Contenido principal -->
+  <center>
+    <h1>¡Bienvenidos pequeños genios! 🎉</h1>
+    <p>
+      Aquí aprenderás las <b>operaciones básicas</b> de una forma 
+      <span class="resaltado">fácil</span>, 
+      <span class="resaltado">divertida</span> y 
+      <span class="resaltado">colorida</span>.  
+      Descubre cómo sumar, restar, multiplicar y dividir mientras te diviertes aprendiendo.  
+      ¡Conviértete en un <b>superhéroe de las matemáticas</b>! 🦸‍♂️🦸‍♀️
+    </p>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Niños aprendiendo matemáticas">
+
+    <div class="botones">
+      <a href="suma.html" class="suma">Aprender Suma ➕</a>
+      <a href="resta.html" class="resta">Aprender Resta ➖</a>
+      <a href="multiplicacion.html" class="multi">Multiplicación ✖️</a>
+      <a href="division.html" class="divi">División ➗</a>
+    </div>
+  </center>
+</body>
+</html>

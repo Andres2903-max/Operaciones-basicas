@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendamos a Restar</title>
+  <style>
+    body { font-family: "Comic Sans MS", cursive; background: linear-gradient(#ffd6a5, #ffc078); margin: 0; text-align: center; }
+    .barra { background-color: #0096c7; padding: 15px; }
+    .barra a { text-decoration: none; color: white; margin: 0 10px; padding: 10px 15px; border-radius: 8px; transition: 0.3s; }
+    .barra a:hover { background-color: #00b4d8; }
+    h1 { color: #ff6b6b; font-size: 2.5em; margin-top: 40px; }
+    p { font-size: 1.3em; width: 80%; margin: auto; }
+    img { width: 150px; margin: 20px; animation: flotar 3s ease-in-out infinite; }
+    input { font-size: 1.1em; padding: 8px; border-radius: 8px; border: 2px solid #ff6b6b; }
+    button { background-color: #ff6b6b; color: white; border: none; padding: 10px 20px; border-radius: 10px; font-weight: bold; transition: 0.3s; }
+    button:hover { background-color: #fa5252; transform: scale(1.1); }
+    @keyframes flotar { 0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);} }
+  </style>
+</head>
+<body>
+  <div class="barra">
+    <a href="Pagina web-proyecto.html">Inicio</a>
+    <a href="suma.html">Suma ➕</a>
+    <a href="resta.html">Resta ➖</a>
+    <a href="multiplicacion.html">Multiplicación ✖️</a>
+    <a href="division.html">División ➗</a>
+  </div>
+
+  <center>
+    <h1>¡Aprendamos a Restar! ➖</h1>
+    <p>Restar es quitar. Si tienes <b>8 dulces</b> 🍬 y te comes <b>3</b>, te quedan <b>5</b> 🍬.</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/1029/1029183.png" alt="Resta divertida">
+
+    <h2>🧮 ¡Hora de practicar!</h2>
+    <p>Resuelve: 9 - 4 = <input type="number" id="res1"> </p>
+    <p>Resuelve: 10 - 6 = <input type="number" id="res2"> </p>
+    <button onclick="comprobar()">Comprobar</button>
+  </center>
+
+  <script>
+    function comprobar() {
+      let r1 = document.getElementById("res1").value;
+      let r2 = document.getElementById("res2").value;
+
+      if (r1 == 5 && r2 == 4) {
+        alert('¡Excelente trabajo! 🎉');
+      } else {
+        alert('❌ ¡Ups! Alguna respuesta está mal, inténtalo de nuevo.');
+      }
+    }
+  </script>
+</body>
+</html>
